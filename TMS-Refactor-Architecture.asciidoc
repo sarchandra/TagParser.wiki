@@ -1,0 +1,22 @@
+ASCIIDoc allows paragraphs to have optional titles or icons to denote special sections. To make a normal paragraph, simply add a line between ~blocks~ and a new ^paragraph^ will start. If you want to title your paragraphs, adda line prefixed by . (full stop). An example paragraph with _optional_ title is displayed below:
+
+.*Optional Title*
+
+This is my paragraph. It is two sentences long.
+
+----
+# i just wrote a comment in python
+# and maybe one more
+----
+
+////
+My comment block is here now
+
+It can be multiple paragraphs. Really.
+////
+
+
+https://github.com/[GitHub]
+____
+This is my quote block. Quote something nice here, otherwise there is no point in quoting.
+____
